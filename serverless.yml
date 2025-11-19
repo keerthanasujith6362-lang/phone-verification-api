@@ -1,0 +1,12 @@
+service: phone-verification-api
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: ap-south-1
+
+functions:
+  app:
+    handler: src/lambda.handler
+    events:
+      - httpApi: "*"
